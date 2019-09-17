@@ -8,7 +8,7 @@ _OpenPyLivox is not published as a PyPI package. However, it can still be instal
 
    ```pip install git+https://github.com/ryan-brazeal-ufl/openpylivox.git```
 
-3. Importing the library into your Python3 project code
+3. Importing the OpenPyLivox library into your Python3 project code
 
    ```import openpylivox as opl```
 
