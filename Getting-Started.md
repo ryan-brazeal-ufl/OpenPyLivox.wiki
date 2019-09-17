@@ -2,7 +2,7 @@
 
 **1. Read this Wiki, yes...all the pages!**
 
-_OpenPyLivox is not published as a PyPI package. However, it can still be installed using_ ```pip install``` _but the command requires a slightly different form, in order to call this GitHub repository._
+_OpenPyLivox is not published as a PyPI package. However, it can still be installed using_ ```pip install``` _but the command requires a slightly different form, in order to use this GitHub repository._
 
 2. Installing OpenPyLivox
 
