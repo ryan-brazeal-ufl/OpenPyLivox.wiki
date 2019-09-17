@@ -12,3 +12,6 @@ _OpenPyLivox is not published as a PyPI package. However, it can still be instal
 
    ```import openpylivox as opl```
 
+4. Instantiate an openpylivox sensor object
+
+   ```sensor = opl.openpylivox([bool])```
