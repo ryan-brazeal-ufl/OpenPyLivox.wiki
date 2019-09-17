@@ -1,6 +1,7 @@
-# (Work in Progress) Getting Started
-***
-_Currently OpenPyLivox is not a PyPI package and therefore it needs to be manually _
+# Getting Started
 
-   1. Installing Dependencies
-      - OpenPyLivox relies on a couple Python
+_OpenPyLivox is not published as a PyPI package. However, it can still be installed using_ ```pip install``` _but the command requires a slightly different form in order to call this GitHub repository._
+
+   1. Installing OpenPyLivox
+
+      ```pip install git+https://github.com/ryan-brazeal-ufl/openpylivox.git```
