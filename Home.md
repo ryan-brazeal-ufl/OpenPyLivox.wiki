@@ -3,6 +3,7 @@
 ***
 **Table of Contents:**
    1. [Getting Started](./Getting-Started)
-   2. Sensor Connection Options
-   3. OpenPyLivox API Functions/Methods
-   4. OpenPyLivox Properties
+   2. [Sensor Connection Options](./Sensor-Connection-Options)
+   3. [Methods](./Methods)
+   4. [Properties](./Properties)
+   5. [Functions](./Functions)
