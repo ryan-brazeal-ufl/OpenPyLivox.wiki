@@ -7,6 +7,6 @@ There are four connection parameters used to establish the necessary UDP communi
 
 There are two different connection methods that an OpenPyLivox object can use to establish a connection to a Livox lidar sensor. The first method, attempts to automatically detect and specify all four of the required connection parameters for the user. This method works well with both dynamic and static IP based networks. The method call is:
 
- ```sensor.auto_connect()``` 
+`sensor.auto_connect([computerIP])`
 
 
