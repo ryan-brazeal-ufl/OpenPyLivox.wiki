@@ -9,4 +9,4 @@ There are two different connection methods that an OpenPyLivox object can use to
 
 `sensor.auto_connect([computerIP])`
 
-
+The optional *string* `[computerIP]` argument can be used in the cases where, the IP address of the user's computer is not being automatically detected correctly. Currently, user computer's that are connected to multiple networks (e.g., Wi-Fi and wired Ethernet) may experience a problem having their desired IP address being automatically detected. Also, some Linux based systems may experience a problem with their IP address being correctly detected **(this is currently being investigated)**.
