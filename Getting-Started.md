@@ -17,7 +17,7 @@ _OpenPyLivox is not published as a PyPI package. However, it can still be instal
    `sensor = opl.openpylivox([showMessages])`<br><br>
 The optional *boolean* `[showMessages]` argument, states if object information messages will be printed to the screen (default = False). It is **recommended** when starting out with openpylivox, that a user sets this argument to **True**.<br>e.g., ```sensor = opl.openpylivox(True)```
 
-   <u>**IMPORTANT NOTE:</u> for the remainder of this documentation, the Python object name for the OpenPyLivox sensor object will be** `sensor`. **Therefore, if a user instantiates their OpenPyLivox sensor object and uses a different Python object** `name`, **that** `name` **will need to be used in replace of** `sensor`
+   <u>**IMPORTANT NOTE:**</u> for the remainder of this documentation, the Python object name for the OpenPyLivox sensor object will be `sensor`. Therefore, if a user instantiates their OpenPyLivox sensor object and uses a different Python object `name`, that `name` will need to be used in replace of `sensor`
 
 5. Upgrading OpenPyLivox to the latest version, can be performed by the following command
 
