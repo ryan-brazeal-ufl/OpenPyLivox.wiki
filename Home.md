@@ -1,5 +1,5 @@
 # Welcome to the OpenPyLivox Wiki!
-### Wiki applies to Version: 1.0
+### Wiki applies to Version: 1.0.3
 ***
 **Table of Contents:**
    1. [Getting Started](./1.-Getting-Started)
